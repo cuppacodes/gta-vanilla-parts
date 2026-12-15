@@ -1,0 +1,24 @@
+# Rockstar's data and anything built from it: never committed. Rebuild it from your own install (see README).
+dumps/
+library/raw/
+library/blend/
+library/previews/
+library/*.txt
+# local toolchain and clones
+tools/dotnet/
+tools/CodeWalker/
+parts/
+# build output
+bin/
+obj/
+out/
+__pycache__/
+# machine-specific paths
+env.ps1
+index.json
+library/catalog/
+library/vehicles_meta.json
+library/parts.csv
+library/INDEX.md
+library/*.json
+tools/dotnet-install.ps1
